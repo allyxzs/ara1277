@@ -1,0 +1,46 @@
+{
+  "months": [
+    {
+      "month": "Jan",
+      "hours": 320,
+      "completions": 145,
+      "target_hours": 400,
+      "target_completions": 180
+    },
+    {
+      "month": "Feb",
+      "hours": 365,
+      "completions": 168,
+      "target_hours": 400,
+      "target_completions": 180
+    },
+    {
+      "month": "Mar",
+      "hours": 410,
+      "completions": 192,
+      "target_hours": 400,
+      "target_completions": 180
+    },
+    {
+      "month": "Apr",
+      "hours": 388,
+      "completions": 171,
+      "target_hours": 420,
+      "target_completions": 190
+    },
+    {
+      "month": "May",
+      "hours": 455,
+      "completions": 214,
+      "target_hours": 420,
+      "target_completions": 190
+    },
+    {
+      "month": "Jun",
+      "hours": 472,
+      "completions": 228,
+      "target_hours": 450,
+      "target_completions": 210
+    }
+  ]
+}
