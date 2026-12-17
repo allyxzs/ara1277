@@ -1,0 +1,11 @@
+{
+  "name": "ara1277",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "ARA 1277 Internal Training Dashboard",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  }
+}
